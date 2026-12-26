@@ -10,7 +10,7 @@ export default function Chat() {
   const messagesEndRef = useRef(null);
 
   // IMPORTANT: Replace with your own API key or proxy via backend for security
-  const API_KEY = "AIzaSyBowWQ-fAAAyOg1dHYqCTp1afdi-SoxaMY";
+  const API_KEY = import.meta.env.VITE_GEMINI_API_KEY;
 
   // Fixed: Use stable gemini-2.5-flash (recommended for chat as of Dec 2025)
   const API_URL = `https://generativelanguage.googleapis.com/v1/models/gemini-1.5-turbo-0.1-flash:generateContent?key=${API_KEY}`;
